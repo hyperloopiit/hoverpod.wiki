@@ -27,5 +27,7 @@ To build and test the GUI:
 # MacOS
 1. Install VSCode
 2. Install XCode tools to get Clang for building c++
-3. Make sure OpenGL is installed
-4. Clone repository and build with Clang
+3. Install the C++ extension
+4. Install the CMake extension
+5. Make sure OpenGL is installed
+6. Clone repository and build with Clang
