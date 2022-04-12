@@ -25,7 +25,7 @@ To build and test the GUI:
 ***
 
 # MacOS
-Probably won't take my time to figure this out for you guys sorry. You need to set OPENGL_INCLUDE path manually, it's deprecated in newer versions of MacOS. You can install a virtual machine, here are the steps I took.
-1. Install [UTM](https://mac.getutm.app/)
-2. Follow [this guide](https://mac.getutm.app/gallery/ubuntu-20-04) to install Ubuntu on UTM
-3. Follow the Linux steps above
+1. Install VSCode
+2. Install XCode tools to get Clang for building c++
+3. Make sure OpenGL is installed
+4. Clone repository and build with Clang
